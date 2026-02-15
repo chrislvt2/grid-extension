@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Red Grid Overlay",
+  "version": "1.0",
+  "description": "[JS] Shows 12 red transparent columns overlay",
+
+  "permissions": ["storage", "tabs", "activeTab", "scripting"],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {}
+}
